@@ -1,26 +1,50 @@
-<p align="center">
-  <img src="images/icon.png" width="120" alt="シマリス写真家のアイコン">
-</p>
-
-<h1 align="center">シマリス写真家（Android版）</h1>
+<h1 align="center">シマリスゲーム（Android版）</h1>
 
 <p align="center">
-森にあらわれるシマリスを、いちばんいい瞬間に撮影するゲームです。<br>
-ポーズによって点数が変わります。レアなシマリスほど、すぐにいなくなっちゃうかも…？
+masa_movie のエゾシマリスたちが出てくる、小さなゲームです。<br>
+どちらも無料・広告なしで遊べます。
 </p>
 
 ---
 
 ## 📥 ダウンロード
 
-### 👉 [シマリス写真家をダウンロード（.apk）](https://github.com/masa-movie/shimarisu-apk/releases/latest/download/shimarisu-photographer.apk)
-
 - **Androidスマホ専用**です
 - いつでも**最新版**がダウンロードされます
-- 無料です
+- 遊びたいゲームのリンクをタップしてください
 
-> 📱 **iPhoneの方は**、アプリを入れなくてもブラウザで遊べます
-> 👉 [Web版で遊ぶ](https://claude.ai/artifact/CfNSAxRBZCS5UUsT25e8Zu)
+<table>
+<tr>
+<td width="140" align="center"><img src="images/icon-adventure.png" width="110" alt="ちびっこシマリスの冒険のアイコン"></td>
+<td>
+
+### 🏠 おうちに帰ろう！ちびっこシマリスの冒険
+
+夕暮れの森で、ドングリをほお袋に詰めながら、100m先のおうちをめざす横スクロールゲームです。<br>
+キツネを跳び越えたり、カラスから草むらに隠れたりしながら、ちびっこシマリスを無事におうちに帰してあげてね。
+
+👉 **[ちびっこシマリスの冒険をダウンロード（.apk）](https://github.com/masa-movie/shimarisu-apk/releases/latest/download/shimarisu-adventure.apk)**
+
+📱 iPhoneの方は [Web版で遊ぶ](https://claude.ai/artifact/C96FCkVtWgMGnAL84A6MZQ)
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center"><img src="images/icon-photographer.png" width="110" alt="シマリス写真家のアイコン"></td>
+<td>
+
+### 📷 シマリス写真家
+
+森にあらわれるシマリスを、いちばんいい瞬間に撮影するゲームです。<br>
+ポーズによって点数が変わります。レアなシマリスほど、すぐにいなくなっちゃうかも…？
+
+👉 **[シマリス写真家をダウンロード（.apk）](https://github.com/masa-movie/shimarisu-apk/releases/latest/download/shimarisu-photographer.apk)**
+
+📱 iPhoneの方は [Web版で遊ぶ](https://claude.ai/artifact/CfNSAxRBZCS5UUsT25e8Zu)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -31,12 +55,13 @@ Google Playを通さないアプリなので、途中で**警告が出ますが�
 
 1. 上の「ダウンロード」をタップします
    「このファイルは有害な可能性があります」などと出たら「**ダウンロード**」を選びます
-2. ダウンロードが終わったら、通知か「ファイル」アプリから **shimarisu-photographer.apk** を開きます
+2. ダウンロードが終わったら、通知か「ファイル」アプリから、ダウンロードした **.apk** を開きます
 3. 「**この提供元のアプリをインストールすることは許可されていません**」と出たら
    「**設定**」→「**この提供元のアプリを許可**」をオンにして、戻ります
 4. 「**インストール**」をタップします
    「Playプロテクト」の警告が出たら「**詳細**」→「**インストールする**」を選びます
-5. ホーム画面にシマリスのアイコンが出たら完了です 🐿️
+5. ホーム画面にシマリスのアイコンが出たら完了です 🐿️<br>
+   （2つとも遊ぶときは、もう1つも同じ手順で入れてください）
 
 ### 🔄 アップデートするとき
 
